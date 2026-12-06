@@ -19,11 +19,21 @@ connect with me??? ---> www.linkedin.com/in/farinattar
 
 ## 🏅 Certifications
 
-<p align="left">
-  <a href="https://www.credly.com/badges/4bab2b15-995f-4dab-8b41-b27c489112a2" target="_blank">
-    <img src="https://images.credly.com/size/340x340/images/f101c6ac-8a2d-4220-b381-70e3e6c364e3/blob" width="130" alt="Claude Certified Developer - Foundations (Anthropic)" />
-  </a>
-</p>
+<table>
+  <tr>
+    <td align="center" width="150">
+      <a href="https://www.credly.com/badges/4bab2b15-995f-4dab-8b41-b27c489112a2" target="_blank">
+        <img src="https://images.credly.com/size/340x340/images/f101c6ac-8a2d-4220-b381-70e3e6c364e3/blob" width="115" alt="Claude Certified Developer - Foundations (Anthropic)" />
+      </a>
+    </td>
+    <td>
+      <b>Claude Certified Developer – Foundations (CCDV-F)</b><br/>
+      <sub>Issued by <b>Anthropic</b> · Dec 2026</sub><br/><br/>
+      <i>spent a week deep-diving into agents, MCP, prompt engineering & evals — and walked out with the official cert.</i><br/><br/>
+      <a href="https://www.credly.com/badges/4bab2b15-995f-4dab-8b41-b27c489112a2" target="_blank">verify credential on credly ↗</a>
+    </td>
+  </tr>
+</table>
 
 ## 🏆 GSSOC(24) Badges
 
