@@ -17,16 +17,24 @@ without overthinking it
 connect with me??? ---> www.linkedin.com/in/farinattar
 <br/>
 
+## 🏅 Certifications
+
+<p align="left">
+  <a href="https://www.credly.com/badges/4bab2b15-995f-4dab-8b41-b27c489112a2" target="_blank">
+    <img src="https://images.credly.com/size/340x340/images/f101c6ac-8a2d-4220-b381-70e3e6c364e3/blob" width="130" alt="Claude Certified Developer - Foundations (Anthropic)" />
+  </a>
+</p>
+
 ## 🏆 GSSOC(24) Badges
 
-<div style="display:flex; flex-wrap:wrap; gap:14px; justify-content:center;">
-  <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/Postman%20White.png" width="90"/>
-  <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/1.png" width="90"/>
-  <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/2.png" width="90"/>
-  <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/3.png" width="90"/>
-  <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/4.png" width="90"/>
-  <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/5.png" width="90"/>
-</div>
+<p align="left">
+  <img src="https://raw.githubusercontent.com/FARINATTAR/Postman-Challenge/main/docs/assets/Postman%20White.png" width="90"/>
+  <img src="https://raw.githubusercontent.com/FARINATTAR/Postman-Challenge/main/docs/assets/1.png" width="90"/>
+  <img src="https://raw.githubusercontent.com/FARINATTAR/Postman-Challenge/main/docs/assets/2.png" width="90"/>
+  <img src="https://raw.githubusercontent.com/FARINATTAR/Postman-Challenge/main/docs/assets/3.png" width="90"/>
+  <img src="https://raw.githubusercontent.com/FARINATTAR/Postman-Challenge/main/docs/assets/4.png" width="90"/>
+  <img src="https://raw.githubusercontent.com/FARINATTAR/Postman-Challenge/main/docs/assets/5.png" width="90"/>
+</p>
 
 <br/>
 <br/>
